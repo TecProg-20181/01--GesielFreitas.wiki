@@ -170,7 +170,6 @@ All comments should follow the following practices:
   1. Comments should be complete sentences
   1. All comments must have a blank line before and after
   1. Comments must have a maximum of 80 characters per line
-  1. All comments must be idented with the code
   1. All comments must begin with first letter capitalized
   1. All comments must be written in English
   1. Single line comments must be written with // (space) (comment)
