@@ -5,13 +5,8 @@ This document is the style guide of the photopobre's project
 [1. Declarations](#1-declarations)  
 [2. Indentation](#2-indentation)  
 [3. Scope](#3-scope)  
-[4. Whitespaces](#4-whitespaces)  
-[5. Lines](#5-lines)
-[6. Statements](#5-lines)  
-[7. Exceptions](#6-exceptions)  
-[8. Comments](#7-comments)  
-[9. Documentation](#8-documentation)  
-[10. Good habits](#9-good-habits)  
+[4. Comments](#7-comments)  
+[5. Good habits](#9-good-habits)  
 
 ## 1. Declarations
 
